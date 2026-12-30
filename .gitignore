@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+brief/
+catboost_info/
+data/train_test.csv
+data/validation.csv
+data/validation_predictions_template.csv
+Loom_notes.md
